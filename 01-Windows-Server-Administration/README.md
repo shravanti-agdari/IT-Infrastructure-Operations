@@ -17,9 +17,7 @@ This workstream documents practical Windows Server deployment, configuration, ad
 |---|---|---|
 | [Azure Windows Server 2022 Secure RDP Administration Lab](Azure-Windows-Server-RDP-Lab/README.md) | Azure-hosted Windows Server access and administration | Documented |
 | [Day 4 — Windows Services and Processes](Day-04-Windows-Services-and-Processes/README.md) | Service state, startup configuration, dependencies, process inspection and safe process management | Completed; follow-up items recorded |
-| Day 5 — Event Viewer and Server Troubleshooting | Windows event logs, event levels, event details and diagnostic workflow | Next |
-
-New day-level records should be added beneath this workstream, using a dedicated folder for the topic and an `Evidence/` directory for supporting material.
+| [Day 5 — Event Viewer and Server Troubleshooting](Day-05-Event-Viewer-and-Server-Troubleshooting/README.md) | Windows logs, event filtering, event investigation, DNS and Windows Time diagnostics | **Completed** |
 
 ## Operational documentation expectations
 
