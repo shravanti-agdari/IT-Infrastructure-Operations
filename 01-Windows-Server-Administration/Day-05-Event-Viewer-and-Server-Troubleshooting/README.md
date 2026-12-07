@@ -1,4 +1,4 @@
-# Day 5 – Event Viewer and Server Troubleshooting
+ Event Viewer and Server Troubleshooting
 
 **Track:** 8-week IT Infrastructure Operations programme  
 **Week:** 1 – Windows Server Administration  
