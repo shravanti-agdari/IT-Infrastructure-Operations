@@ -1,16 +1,42 @@
 # Windows Server Administration
 
-This workstream covers Windows Server deployment and day-to-day administration.
+This workstream documents practical Windows Server deployment, configuration, administration, security, maintenance, and troubleshooting.
 
-## Planned areas
-- Windows Server installation and configuration
-- Local users, groups, permissions, and security policy
-- Server roles, features, and services
-- Remote Desktop administration and hardening
-- Windows Update, patching, and maintenance
-- Event Viewer and PowerShell-based diagnostics
+## Scope
 
-## Projects
-- [Azure Windows Server 2022 Secure RDP Administration Lab](Azure-Windows-Server-RDP-Lab/README.md)
+- Windows Server architecture, editions, and administration tools
+- Local users, groups, permissions, and security controls
+- Windows services, processes, and resource inspection
+- Remote Desktop administration and secure access
+- Event Viewer, Windows logs, and PowerShell diagnostics
+- Server maintenance, operational validation, and troubleshooting
 
-Each lab should include configuration details, PowerShell checks where appropriate, validation evidence, troubleshooting, security, and cleanup steps.
+## Lab and project records
+
+| Record | Focus | Status |
+|---|---|---|
+| [Azure Windows Server 2022 Secure RDP Administration Lab](Azure-Windows-Server-RDP-Lab/README.md) | Azure-hosted Windows Server access and administration | Documented |
+| [Day 4 — Windows Services and Processes](Day-04-Windows-Services-and-Processes/README.md) | Service state, startup configuration, dependencies, process inspection and safe process management | Completed; follow-up items recorded |
+| Day 5 — Event Viewer and Server Troubleshooting | Windows event logs, event levels, event details and diagnostic workflow | Next |
+
+New day-level records should be added beneath this workstream, using a dedicated folder for the topic and an `Evidence/` directory for supporting material.
+
+## Operational documentation expectations
+
+Each lab should include:
+
+- Environment details and learning objectives
+- Commands and configuration steps actually performed
+- Expected versus observed results
+- Validation and troubleshooting procedures
+- Security and operational impact considerations
+- Evidence with sensitive information redacted
+- Outstanding work and follow-up actions
+
+Use PowerShell for repeatable inspection and administration where appropriate. Record whether a command was read-only or changed system configuration, and document rollback steps for changes.
+
+## Safe administration
+
+Do not stop critical services, terminate operating-system processes, or change server configuration without understanding the impact. Capture the initial state, assess dependencies, make one controlled change at a time, and verify the result.
+
+See the [portfolio root](../README.md) for the overall programme, documentation standard, evidence policy, and Git workflow.
