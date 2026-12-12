@@ -10,8 +10,8 @@ The portfolio is built around an applied 56-day learning programme. Each lab is 
 
 | Workstream | Focus | Status |
 |---|---|---|
-| [01 · Windows Server Administration](01-Windows-Server-Administration/README.md) | Windows Server operations, services, processes, RDP, diagnostics | In progress |
-| [02 · Linux Server Administration](02-Linux-Server-Administration/README.md) | Linux administration, users, groups, permissions, services | Planned |
+| [01 · Windows Server Administration](01-Windows-Server-Administration/README.md) | Windows Server operations, services, processes, RDP, diagnostics | Completed through Day 7 |
+| [02 · Linux Server Administration](02-Linux-Server-Administration/README.md) | Linux fundamentals, environment, users, groups, permissions and services | In progress — Days 8–9 completed |
 | [03 · Network Administration](03-Network-Administration/README.md) | IP addressing, subnetting, connectivity, protocols, troubleshooting | Planned |
 | [04 · Active Directory](04-Active-Directory/README.md) | Directory services, identity, groups, authentication and access | Planned |
 | [05 · DNS and DHCP](05-DNS-and-DHCP/README.md) | Name resolution, address assignment and troubleshooting | Planned |
@@ -23,11 +23,11 @@ The portfolio is built around an applied 56-day learning programme. Each lab is 
 
 **Programme:** 8-week / 56-day IT Infrastructure Operations curriculum
 
-- Completed: Days 1–6
-- Next lesson: Day 7 — Project 1 testing, evidence review, documentation and GitHub verification
-- Current practical environments: Windows 10 workstation and existing Azure Windows Server 2022 VM, selected according to task requirements
+- Completed: Days 1–9
+- Next lesson: Day 10 — Linux File System and Essential Commands
+- Current practical environments: Windows workstation with Ubuntu on WSL 2, and the existing Azure Windows Server VM when server-specific tasks require it
 
-Azure-dependent practical exercises are prioritised ahead of the Azure credit expiry. Remaining topics use the local workstation and local lab environments wherever technically appropriate.
+Azure-dependent practical exercises are prioritised according to available credits and expiry. Remaining topics use local environments wherever technically appropriate.
 
 ## Featured practical work
 
@@ -35,6 +35,8 @@ Azure-dependent practical exercises are prioritised ahead of the Azure credit ex
 - [Day 4 — Windows Services and Processes](01-Windows-Server-Administration/Day-04-Windows-Services-and-Processes/README.md)
 - [Day 5 — Event Viewer and Server Troubleshooting](01-Windows-Server-Administration/Day-05-Event-Viewer-and-Server-Troubleshooting/README.md)
 - [Day 6 — Project 1: Windows Server Administration Lab](01-Windows-Server-Administration/Day-06-Project-01-Windows-Server-Administration-Lab/README.md)
+- [Day 8 — Linux Introduction and Architecture](02-Linux-Server-Administration/Day-08-Linux-Introduction-and-Architecture/README.md)
+- [Day 9 — Linux Installation and Environment](02-Linux-Server-Administration/Day-09-Linux-Installation-and-Environment/README.md)
 
 ## Engineering documentation standard
 
