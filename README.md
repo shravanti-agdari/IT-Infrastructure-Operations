@@ -11,7 +11,7 @@ The portfolio is built around an applied 56-day learning programme. Each lab is 
 | Workstream | Focus | Status |
 |---|---|---|
 | [01 · Windows Server Administration](01-Windows-Server-Administration/README.md) | Windows Server operations, services, processes, RDP, diagnostics | Completed through Day 7 |
-| [02 · Linux Server Administration](02-Linux-Server-Administration/README.md) | Linux fundamentals, environment, users, groups, permissions and services | In progress — Days 8–9 completed |
+| [02 · Linux Server Administration](02-Linux-Server-Administration/README.md) | Linux fundamentals, environment, filesystems, users, groups and permissions | In progress — Days 8–11 completed |
 | [03 · Network Administration](03-Network-Administration/README.md) | IP addressing, subnetting, connectivity, protocols, troubleshooting | Planned |
 | [04 · Active Directory](04-Active-Directory/README.md) | Directory services, identity, groups, authentication and access | Planned |
 | [05 · DNS and DHCP](05-DNS-and-DHCP/README.md) | Name resolution, address assignment and troubleshooting | Planned |
@@ -23,8 +23,8 @@ The portfolio is built around an applied 56-day learning programme. Each lab is 
 
 **Programme:** 8-week / 56-day IT Infrastructure Operations curriculum
 
-- Completed: Days 1–9
-- Next lesson: Day 10 — Linux File System and Essential Commands
+- Completed: Days 1–11
+- Next lesson: Day 12 — Linux File Permissions
 - Current practical environments: Windows workstation with Ubuntu on WSL 2, and the existing Azure Windows Server VM when server-specific tasks require it
 
 Azure-dependent practical exercises are prioritised according to available credits and expiry. Remaining topics use local environments wherever technically appropriate.
@@ -37,6 +37,8 @@ Azure-dependent practical exercises are prioritised according to available credi
 - [Day 6 — Project 1: Windows Server Administration Lab](01-Windows-Server-Administration/Day-06-Project-01-Windows-Server-Administration-Lab/README.md)
 - [Day 8 — Linux Introduction and Architecture](02-Linux-Server-Administration/Day-08-Linux-Introduction-and-Architecture/README.md)
 - [Day 9 — Linux Installation and Environment](02-Linux-Server-Administration/Day-09-Linux-Installation-and-Environment/README.md)
+- [Day 10 — Linux File System and Essential Commands](02-Linux-Server-Administration/Day-10-Linux-File-System-and-Essential-Commands/README.md)
+- [Day 11 — Linux Users and Groups](02-Linux-Server-Administration/Day-11-Linux-Users-and-Groups/README.md)
 
 ## Engineering documentation standard
 
