@@ -1,15 +1,25 @@
-# Linux Administration Evidence — Days 08 and 09
+# Linux Administration Evidence — Days 08–11
 
-## Evidence package
-Upload the single combined PDF named:
+## Evidence packages
+
+### Days 08 and 09
+Upload the combined PDF named:
 
 `Day-08-and-Day-09-Linux-Administration-Evidence.pdf`
 
-This PDF contains the two terminal screenshots and a concise record of the commands, captured observations, and evidence limitations for:
-- Day 08 — Linux Introduction and Architecture
-- Day 09 — Linux Installation and Environment
+This package documents Linux introduction, WSL 2 verification, Ubuntu release information, user identity, hostname, shell, and working directory.
+
+### Days 10 and 11
+Upload the combined PDF named:
+
+`Day-10-and-Day-11-Linux-Administration-Evidence.pdf`
+
+This package documents:
+- Day 10 — Linux directory and file operations, including directory creation, file creation, copying, renaming, and recursive listing.
+- Day 11 — Linux user and group inspection, sudo authorization verification, and Ubuntu password-recovery troubleshooting.
 
 ## Evidence handling
-- Confirm the screenshots are readable after upload.
+- Confirm screenshots remain readable after upload.
 - Do not add credentials, tokens, private keys, or other secrets.
-- The PDF is a combined evidence artifact for both day records; do not create separate duplicate PDFs for each day.
+- The password value is not part of the evidence and must never be committed.
+- Each PDF is a combined evidence artifact for the two days listed; avoid creating duplicate individual PDFs.
